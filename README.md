@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0704-binary-search) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0410-split-array-largest-sum) |
 | [0486-predict-the-winner](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0486-predict-the-winner) |
+| [0542-01-matrix](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0907-sum-of-subarray-minimums) |
@@ -610,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0301-remove-invalid-parentheses) |
+| [0542-01-matrix](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0733-flood-fill) |
@@ -739,6 +742,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0994-rotting-oranges) |
