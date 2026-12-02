@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1020-number-of-enclaves) |
 | [1140-stone-game-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1140-stone-game-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1254-number-of-closed-islands) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0645-set-mismatch) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1386-cinema-seat-allocation) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1143-longest-common-subsequence](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -597,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1020-number-of-enclaves) |
+| [1202-smallest-string-with-swaps](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/3310-remove-methods-from-project) |
@@ -623,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1254-number-of-closed-islands) |
 | [3310-remove-methods-from-project](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -736,6 +742,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1020-number-of-enclaves) |
+| [1202-smallest-string-with-swaps](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2076-process-restricted-friend-requests](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/2076-process-restricted-friend-requests) |
