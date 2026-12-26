@@ -1,29 +1,21 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-        int n = nums.length;
-
-        int count = 0;
         int k = 0;
-        for(int i=0;i<n;i++)
+        int count = 0;
+
+        for(int i = 0; i<nums.length; i++)
         {
-            if(nums[i] == 0)
-            { 
-                count++;
-                
-            }
+            if(nums[i] == 0) count++;
             else
             {
-                nums[k] = nums[i];
-                k++;
+                nums[k++] = nums[i];
             }
         }
-        while(count>0)
+
+        while(count > 0)
         {
-            nums[k] = 0;
-            k++;
+            nums[k++] = 0;
             count--;
         }
-
-        
     }
 }
