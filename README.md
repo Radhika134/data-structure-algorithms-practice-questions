@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0168-excel-sheet-column-title) |
 | [0486-predict-the-winner](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0836-rectangle-overlap) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0115-distinct-subsequences) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -889,6 +891,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0070-climbing-stairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
