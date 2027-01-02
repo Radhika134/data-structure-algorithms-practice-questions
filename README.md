@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0200-number-of-islands) |
+| [0229-majority-element-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0349-intersection-of-two-arrays) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0451-sort-characters-by-frequency) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0205-isomorphic-strings) |
+| [0229-majority-element-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0451-sort-characters-by-frequency) |
@@ -575,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0451-sort-characters-by-frequency) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -954,4 +958,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Radhika134/data-structure-algorithms-practice-questions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
